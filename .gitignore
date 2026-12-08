@@ -4,3 +4,4 @@ node_modules/
 
 # Outils et rapports internes (dépôt privé séparé, jamais publiés)
 _outils/
+.claude/
