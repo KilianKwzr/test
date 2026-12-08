@@ -1,3 +1,6 @@
 node_modules/
 *.log
 .DS_Store
+
+# Outils et rapports internes (dépôt privé séparé, jamais publiés)
+_outils/
