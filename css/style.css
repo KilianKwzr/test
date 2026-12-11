@@ -1950,6 +1950,20 @@ button {
     margin-bottom: 28px;
 }
 
+.cta__direct {
+    margin-top: 22px;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+.cta__direct a {
+    color: inherit;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    white-space: nowrap;
+}
+
 /* ==========================================================================
    Prestations (catégories d'événements — cartes images)
    ========================================================================== */
